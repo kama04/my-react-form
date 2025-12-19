@@ -1,0 +1,122 @@
+/* Контейнер форми */
+body, .contact-form {
+  font-family: 'Josefin Sans', sans-serif;
+}
+
+/* Semibold */
+.contact-label {
+  font-weight: 600;
+}
+
+/* Bold */
+.submit-button {
+  font-weight: 700;
+}
+
+.contact-form {
+  max-width: 680px;
+  margin: 140px auto;
+  padding: 24px;
+  background-color: #F7B980;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* Заголовок */
+.contact-label {
+  text-align: center;
+  font-size: 36px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #001F3D;
+}
+
+/* Група поля */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* Label */
+.form-group label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #374151;
+}
+
+/* Input + textarea */
+.form-field {
+  padding: 12px 14px;
+  font-size: 15px;
+  border-radius: 10px;
+  border: 1px solid #ED985F;
+  background-color: #E6E6E6;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  resize: none;
+}
+
+/* Focus */
+.form-field:focus {
+  border-color: #001F3D;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2);
+}
+
+/* Placeholder */
+.form-field::placeholder {
+  color: #9ca3af;
+}
+
+/* Помилка */
+.error-message {
+  font-size: 13px;
+  color: #dc2626;
+  margin-top: 2px;
+}
+
+/* Кнопка */
+.submit-button {
+  margin-top: 10px;
+  padding: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 12px;
+  border: none;
+  background-color: #ED985F;
+  color: #001F3D;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s, box-shadow 0.1s;
+}
+
+/* Hover */
+.submit-button:hover:not(:disabled) {
+  background-color: #4f46e5;
+  box-shadow: 0 6px 18px rgba(79, 70, 229, 0.3);
+}
+
+/* Active */
+.submit-button:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+/* Disabled */
+.submit-button:disabled {
+  background-color: #9ca3af;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+/* Адаптив */
+@media (max-width: 480px) {
+  .contact-form {
+    padding: 20px;
+  }
+
+  .contact-label {
+    font-size: 22px;
+  }
+}
